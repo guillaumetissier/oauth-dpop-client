@@ -4,6 +4,10 @@ All notable changes are documented here. The project follows [Semantic Versionin
 
 ## [Unreleased]
 
+### Changed
+- Security: `SECURITY.md` (private reporting through GitHub), Dependabot updates for the npm dependencies and the
+  GitHub Actions, and a CI workflow (type check, tests on Node 22 and 24, `npm audit`).
+
 ## [0.1.0] - 2026-10-23
 
 First public version, moved out of the auth-server repository.
